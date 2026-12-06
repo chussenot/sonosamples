@@ -1,0 +1,15 @@
+// bassoon_sus: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=woodwinds/bassoon_sus/bassoon_sus_34.flac lokey=31 hikey=35 pitch_keycenter=34 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=140426 // Woodwinds/Bassoon/sus/PSBassoon_A#0_v2_1.wav
+<region> sample=woodwinds/bassoon_sus/bassoon_sus_37.flac lokey=36 hikey=39 pitch_keycenter=37 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=108065 // Woodwinds/Bassoon/sus/PSBassoon_C#1_v2_1.wav
+<region> sample=woodwinds/bassoon_sus/bassoon_sus_41.flac lokey=40 hikey=43 pitch_keycenter=41 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=107729 // Woodwinds/Bassoon/sus/PSBassoon_F1_v2_1.wav
+<region> sample=woodwinds/bassoon_sus/bassoon_sus_45.flac lokey=44 hikey=45 pitch_keycenter=45 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=106639 // Woodwinds/Bassoon/sus/PSBassoon_A1_v2_1.wav
+<region> sample=woodwinds/bassoon_sus/bassoon_sus_46.flac lokey=46 hikey=47 pitch_keycenter=46 tune=-1 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=112701 // Woodwinds/Bassoon/sus/PSBassoon_A#1_v2_1.wav
+<region> sample=woodwinds/bassoon_sus/bassoon_sus_48.flac lokey=48 hikey=51 pitch_keycenter=48 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=128351 // Woodwinds/Bassoon/sus/PSBassoon_C2_v2_1.wav
+<region> sample=woodwinds/bassoon_sus/bassoon_sus_55.flac lokey=52 hikey=57 pitch_keycenter=55 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=110991 // Woodwinds/Bassoon/sus/PSBassoon_G2_v2_1.wav
+<region> sample=woodwinds/bassoon_sus/bassoon_sus_60.flac lokey=58 hikey=61 pitch_keycenter=60 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=130367 // Woodwinds/Bassoon/sus/PSBassoon_C3_v2_1.wav
+<region> sample=woodwinds/bassoon_sus/bassoon_sus_63.flac lokey=62 hikey=65 pitch_keycenter=63 tune=-1 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=107974 // Woodwinds/Bassoon/sus/PSBassoon_D#3_v2_1.wav
+<region> sample=woodwinds/bassoon_sus/bassoon_sus_68.flac lokey=66 hikey=68 pitch_keycenter=68 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=117097 // Woodwinds/Bassoon/sus/PSBassoon_G#3_v2_1.wav
+<region> sample=woodwinds/bassoon_sus/bassoon_sus_69.flac lokey=69 hikey=70 pitch_keycenter=69 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=129914 // Woodwinds/Bassoon/sus/PSBassoon_A3_v2_1.wav
+<region> sample=woodwinds/bassoon_sus/bassoon_sus_72.flac lokey=71 hikey=73 pitch_keycenter=72 tune=-1 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=112076 // Woodwinds/Bassoon/sus/PSBassoon_C4_v2_1.wav
+<region> sample=woodwinds/bassoon_sus/bassoon_sus_75.flac lokey=74 hikey=78 pitch_keycenter=75 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=133651 // Woodwinds/Bassoon/sus/PSBassoon_D#4_v2_1.wav

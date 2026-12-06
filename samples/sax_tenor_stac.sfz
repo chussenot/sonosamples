@@ -1,0 +1,25 @@
+// sax_tenor_stac: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_44.flac lokey=41 hikey=45 pitch_keycenter=44 tune=12 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_G#1_vl2_rr1.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_46.flac lokey=46 hikey=47 pitch_keycenter=46 tune=6 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_A#1_vl2_rr5.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_48.flac lokey=48 hikey=49 pitch_keycenter=48 tune=10 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C2_vl2_rr1.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_50.flac lokey=50 hikey=51 pitch_keycenter=50 tune=14 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_D2_vl2_rr4.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_52.flac lokey=52 hikey=53 pitch_keycenter=52 tune=8 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_E2_vl2_rr1.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_54.flac lokey=54 hikey=55 pitch_keycenter=54 tune=3 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_F#2_vl2_rr7.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_56.flac lokey=56 hikey=56 pitch_keycenter=56 tune=6 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_G#2_vl2_rr1.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_57.flac lokey=57 hikey=58 pitch_keycenter=57 tune=9 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_A2_vl2_rr4.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_60.flac lokey=59 hikey=61 pitch_keycenter=60 tune=7 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C3_vl2_rr4.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_62.flac lokey=62 hikey=63 pitch_keycenter=62 tune=7 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_D3_vl2_rr5.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_64.flac lokey=64 hikey=65 pitch_keycenter=64 tune=8 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_E3_vl2_rr3.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_66.flac lokey=66 hikey=67 pitch_keycenter=66 tune=5 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_F#3_vl2_rr6.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_68.flac lokey=68 hikey=69 pitch_keycenter=68 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_G#3_vl2_rr1.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_70.flac lokey=70 hikey=71 pitch_keycenter=70 tune=-5 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_A#3_vl2_rr4.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_72.flac lokey=72 hikey=73 pitch_keycenter=72 tune=-5 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C4_vl2_rr3.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_74.flac lokey=74 hikey=75 pitch_keycenter=74 tune=3 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_D4_vl2_rr2.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_76.flac lokey=76 hikey=76 pitch_keycenter=76 tune=5 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_E4_vl2_rr4.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_77.flac lokey=77 hikey=78 pitch_keycenter=77 tune=14 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_F4_vl2_rr1.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_80.flac lokey=79 hikey=80 pitch_keycenter=80 tune=6 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_G#4_vl2_rr2.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_81.flac lokey=81 hikey=82 pitch_keycenter=81 tune=2 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_A4_vl2_rr3.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_84.flac lokey=83 hikey=85 pitch_keycenter=84 tune=2 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C5_vl2_rr1.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_86.flac lokey=86 hikey=87 pitch_keycenter=86 tune=-1 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_D5_vl2_rr3.wav
+<region> sample=reeds/sax_tenor_stac/sax_tenor_stac_88.flac lokey=88 hikey=91 pitch_keycenter=88 tune=-2 lovel=1 hivel=127 // Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_E5_vl2_rr1.wav

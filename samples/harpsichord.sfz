@@ -1,0 +1,30 @@
+// harpsichord: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=keys/harpsichord/harpsichord_30.flac lokey=27 hikey=31 pitch_keycenter=30 tune=-11 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_F#0_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_32.flac lokey=32 hikey=33 pitch_keycenter=32 tune=-5 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_G#0_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_34.flac lokey=34 hikey=35 pitch_keycenter=34 tune=-3 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_A#0_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_36.flac lokey=36 hikey=37 pitch_keycenter=36 tune=-12 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C1_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_38.flac lokey=38 hikey=39 pitch_keycenter=38 tune=-2 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_D1_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_40.flac lokey=40 hikey=41 pitch_keycenter=40 tune=-1 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_E1_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_42.flac lokey=42 hikey=43 pitch_keycenter=42 tune=-5 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_F#1_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_44.flac lokey=44 hikey=45 pitch_keycenter=44 tune=-4 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_G#1_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_46.flac lokey=46 hikey=47 pitch_keycenter=46 tune=-4 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_A#1_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_48.flac lokey=48 hikey=49 pitch_keycenter=48 tune=-10 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C2_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_50.flac lokey=50 hikey=51 pitch_keycenter=50 tune=-8 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_D2_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_52.flac lokey=52 hikey=53 pitch_keycenter=52 tune=-6 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_E2_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_54.flac lokey=54 hikey=55 pitch_keycenter=54 tune=-7 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_F#2_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_56.flac lokey=56 hikey=57 pitch_keycenter=56 tune=-7 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_G#2_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_58.flac lokey=58 hikey=59 pitch_keycenter=58 tune=-4 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_A#2_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_60.flac lokey=60 hikey=61 pitch_keycenter=60 tune=-3 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C3_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_62.flac lokey=62 hikey=63 pitch_keycenter=62 tune=-10 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_D3_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_64.flac lokey=64 hikey=65 pitch_keycenter=64 tune=-9 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_E3_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_66.flac lokey=66 hikey=67 pitch_keycenter=66 tune=-7 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_F#3_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_68.flac lokey=68 hikey=69 pitch_keycenter=68 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_G#3_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_70.flac lokey=70 hikey=71 pitch_keycenter=70 tune=-5 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_A#3_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_72.flac lokey=72 hikey=73 pitch_keycenter=72 tune=-6 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C4_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_74.flac lokey=74 hikey=75 pitch_keycenter=74 tune=-6 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_D4_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_76.flac lokey=76 hikey=77 pitch_keycenter=76 tune=-7 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_E4_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_78.flac lokey=78 hikey=79 pitch_keycenter=78 tune=-10 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_F#4_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_80.flac lokey=80 hikey=81 pitch_keycenter=80 tune=-9 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_G#4_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_82.flac lokey=82 hikey=83 pitch_keycenter=82 tune=-7 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_A#4_rr1.wav
+<region> sample=keys/harpsichord/harpsichord_84.flac lokey=84 hikey=87 pitch_keycenter=84 tune=-2 lovel=1 hivel=127 // Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C5_rr1.wav

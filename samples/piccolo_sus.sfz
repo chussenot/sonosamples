@@ -1,0 +1,6 @@
+// piccolo_sus: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=woodwinds/piccolo_sus/piccolo_sus_79.flac lokey=76 hikey=81 pitch_keycenter=79 tune=4 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=127133 // Woodwinds/Piccolo/Sus/piccolo_G4_sustain1.wav
+<region> sample=woodwinds/piccolo_sus/piccolo_sus_84.flac lokey=82 hikey=87 pitch_keycenter=84 tune=-2 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=112399 // Woodwinds/Piccolo/Sus/piccolo_C5_sustain1.wav
+<region> sample=woodwinds/piccolo_sus/piccolo_sus_91.flac lokey=88 hikey=93 pitch_keycenter=91 tune=-1 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=125348 // Woodwinds/Piccolo/Sus/piccolo_G6_sustain1.wav
+<region> sample=woodwinds/piccolo_sus/piccolo_sus_96.flac lokey=94 hikey=99 pitch_keycenter=96 tune=-9 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=118694 // Woodwinds/Piccolo/Sus/piccolo_C6_sustain1.wav

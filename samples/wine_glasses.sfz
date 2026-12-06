@@ -1,0 +1,6 @@
+// wine_glasses: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=world/wine_glasses/wine_glasses_75.flac lokey=72 hikey=76 pitch_keycenter=75 tune=-25 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=135861 // Idiophones/Friction Idiophones/Wine Glasses/Sustains/Slow/glass1_D#4_Slow_1_Main.wav
+<region> sample=world/wine_glasses/wine_glasses_78.flac lokey=77 hikey=80 pitch_keycenter=78 tune=14 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=131279 // Idiophones/Friction Idiophones/Wine Glasses/Sustains/Slow/glass2_F#4_Slow_1_Main.wav
+<region> sample=world/wine_glasses/wine_glasses_82.flac lokey=81 hikey=84 pitch_keycenter=82 tune=-57 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=139730 // Idiophones/Friction Idiophones/Wine Glasses/Sustains/Slow/glass3_A#4_Slow_1_Main.wav
+<region> sample=world/wine_glasses/wine_glasses_86.flac lokey=85 hikey=89 pitch_keycenter=86 tune=-7 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=123200 // Idiophones/Friction Idiophones/Wine Glasses/Sustains/Slow/glass4_D5_Slow_2_Main.wav

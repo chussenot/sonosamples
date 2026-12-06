@@ -1,0 +1,15 @@
+// bassoon_stac: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=woodwinds/bassoon_stac/bassoon_stac_34.flac lokey=31 hikey=36 pitch_keycenter=34 lovel=1 hivel=127 // Woodwinds/Bassoon/stac/PSBassoon_A#0_v2_rr1.wav
+<region> sample=woodwinds/bassoon_stac/bassoon_stac_38.flac lokey=37 hikey=39 pitch_keycenter=38 lovel=1 hivel=127 // Woodwinds/Bassoon/stac/PSBassoon_D1_v2_rr1.wav
+<region> sample=woodwinds/bassoon_stac/bassoon_stac_41.flac lokey=40 hikey=43 pitch_keycenter=41 tune=1 lovel=1 hivel=127 // Woodwinds/Bassoon/stac/PSBassoon_F1_v2_rr1.wav
+<region> sample=woodwinds/bassoon_stac/bassoon_stac_45.flac lokey=44 hikey=46 pitch_keycenter=45 tune=1 lovel=1 hivel=127 // Woodwinds/Bassoon/stac/PSBassoon_A1_v2_rr1.wav
+<region> sample=woodwinds/bassoon_stac/bassoon_stac_48.flac lokey=47 hikey=49 pitch_keycenter=48 tune=-3 lovel=1 hivel=127 // Woodwinds/Bassoon/stac/PSBassoon_C2_v2_rr1.wav
+<region> sample=woodwinds/bassoon_stac/bassoon_stac_51.flac lokey=50 hikey=51 pitch_keycenter=51 tune=-2 lovel=1 hivel=127 // Woodwinds/Bassoon/stac/PSBassoon_D#2_v2_rr1.wav
+<region> sample=woodwinds/bassoon_stac/bassoon_stac_52.flac lokey=52 hikey=53 pitch_keycenter=52 tune=3 lovel=1 hivel=127 // Woodwinds/Bassoon/stac/PSBassoon_E2_v2_rr1.wav
+<region> sample=woodwinds/bassoon_stac/bassoon_stac_55.flac lokey=54 hikey=56 pitch_keycenter=55 tune=-2 lovel=1 hivel=127 // Woodwinds/Bassoon/stac/PSBassoon_G2_v2_rr1.wav
+<region> sample=woodwinds/bassoon_stac/bassoon_stac_57.flac lokey=57 hikey=58 pitch_keycenter=57 tune=1 lovel=1 hivel=127 // Woodwinds/Bassoon/stac/PSBassoon_A2_v2_rr1.wav
+<region> sample=woodwinds/bassoon_stac/bassoon_stac_60.flac lokey=59 hikey=62 pitch_keycenter=60 tune=1 lovel=1 hivel=127 // Woodwinds/Bassoon/stac/PSBassoon_C3_v2_rr1.wav
+<region> sample=woodwinds/bassoon_stac/bassoon_stac_64.flac lokey=63 hikey=65 pitch_keycenter=64 tune=1 lovel=1 hivel=127 // Woodwinds/Bassoon/stac/PSBassoon_E3_v2_rr1.wav
+<region> sample=woodwinds/bassoon_stac/bassoon_stac_67.flac lokey=66 hikey=69 pitch_keycenter=67 tune=-1 lovel=1 hivel=127 // Woodwinds/Bassoon/stac/PSBassoon_G3_v2_rr1.wav
+<region> sample=woodwinds/bassoon_stac/bassoon_stac_72.flac lokey=70 hikey=75 pitch_keycenter=72 tune=-2 lovel=1 hivel=127 // Woodwinds/Bassoon/stac/PSBassoon_C4_v2_rr1.wav

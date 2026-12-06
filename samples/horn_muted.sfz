@@ -1,0 +1,11 @@
+// horn_muted: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=brass/horn_muted/horn_muted_46.flac lokey=43 hikey=48 pitch_keycenter=46 tune=-10 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=108847 // Brass/F Horn/mute/MOHorn_mute_A#1_v2_1.wav
+<region> sample=brass/horn_muted/horn_muted_51.flac lokey=49 hikey=52 pitch_keycenter=51 tune=-10 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=120189 // Brass/F Horn/mute/MOHorn_mute_D#2_v2_1.wav
+<region> sample=brass/horn_muted/horn_muted_53.flac lokey=53 hikey=56 pitch_keycenter=53 tune=-1 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=105839 // Brass/F Horn/mute/MOHorn_mute_F2_v2_1.wav
+<region> sample=brass/horn_muted/horn_muted_60.flac lokey=57 hikey=61 pitch_keycenter=60 tune=-1 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=113021 // Brass/F Horn/mute/MOHorn_mute_C3_v3_1.wav
+<region> sample=brass/horn_muted/horn_muted_63.flac lokey=62 hikey=65 pitch_keycenter=63 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=135099 // Brass/F Horn/mute/MOHorn_mute_D#3_v2_1.wav
+<region> sample=brass/horn_muted/horn_muted_68.flac lokey=66 hikey=69 pitch_keycenter=68 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=105839 // Brass/F Horn/mute/MOHorn_mute_G#3_v2_1.wav
+<region> sample=brass/horn_muted/horn_muted_70.flac lokey=70 hikey=72 pitch_keycenter=70 tune=3 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=110830 // Brass/F Horn/mute/MOHorn_mute_A#3_v2_1.wav
+<region> sample=brass/horn_muted/horn_muted_74.flac lokey=73 hikey=75 pitch_keycenter=74 tune=1 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=111995 // Brass/F Horn/mute/MOHorn_mute_D4_v1_1.wav
+<region> sample=brass/horn_muted/horn_muted_77.flac lokey=76 hikey=80 pitch_keycenter=77 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=106679 // Brass/F Horn/mute/MOHorn_mute_F4_v1_1.wav

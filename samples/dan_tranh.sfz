@@ -1,0 +1,18 @@
+// dan_tranh: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=world/dan_tranh/dan_tranh_47.flac lokey=44 hikey=48 pitch_keycenter=47 tune=-7 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/B1_ff_1.wav
+<region> sample=world/dan_tranh/dan_tranh_49.flac lokey=49 hikey=50 pitch_keycenter=49 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/C#2_ff_1.wav
+<region> sample=world/dan_tranh/dan_tranh_51.flac lokey=51 hikey=52 pitch_keycenter=51 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/D#2_ff_1.wav
+<region> sample=world/dan_tranh/dan_tranh_54.flac lokey=53 hikey=55 pitch_keycenter=54 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/F#2_ff_1.wav
+<region> sample=world/dan_tranh/dan_tranh_56.flac lokey=56 hikey=57 pitch_keycenter=56 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/G#2_ff_1.wav
+<region> sample=world/dan_tranh/dan_tranh_59.flac lokey=58 hikey=60 pitch_keycenter=59 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/B2_ff_1.wav
+<region> sample=world/dan_tranh/dan_tranh_61.flac lokey=61 hikey=62 pitch_keycenter=61 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/C#3_ff_1.wav
+<region> sample=world/dan_tranh/dan_tranh_63.flac lokey=63 hikey=64 pitch_keycenter=63 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/D#3_ff_1.wav
+<region> sample=world/dan_tranh/dan_tranh_66.flac lokey=65 hikey=67 pitch_keycenter=66 tune=-30 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/F#3_ff_1.wav
+<region> sample=world/dan_tranh/dan_tranh_68.flac lokey=68 hikey=69 pitch_keycenter=68 tune=-16 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/G#3_ff_1.wav
+<region> sample=world/dan_tranh/dan_tranh_71.flac lokey=70 hikey=72 pitch_keycenter=71 tune=-4 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/B3_ff_1.wav
+<region> sample=world/dan_tranh/dan_tranh_73.flac lokey=73 hikey=74 pitch_keycenter=73 tune=-6 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/C#4_ff_1.wav
+<region> sample=world/dan_tranh/dan_tranh_75.flac lokey=75 hikey=76 pitch_keycenter=75 tune=-10 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/D#4_ff_1.wav
+<region> sample=world/dan_tranh/dan_tranh_78.flac lokey=77 hikey=79 pitch_keycenter=78 tune=1 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/F#4_ff_1.wav
+<region> sample=world/dan_tranh/dan_tranh_80.flac lokey=80 hikey=81 pitch_keycenter=80 tune=-6 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/G#4_ff_1.wav
+<region> sample=world/dan_tranh/dan_tranh_83.flac lokey=82 hikey=86 pitch_keycenter=83 tune=12 lovel=1 hivel=127 // Chordophones/Zithers/Dan Tranh/Normal/B4_ff_1.wav

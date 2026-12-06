@@ -1,0 +1,13 @@
+// drums: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=percussion/drums/drums_38_v1.flac lokey=38 hikey=38 pitch_keycenter=38 lovel=1 hivel=80 // Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v2_rr1_Mid.wav
+<region> sample=percussion/drums/drums_38_v81.flac lokey=38 hikey=38 pitch_keycenter=38 lovel=81 hivel=127 // Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v5_rr1_Mid.wav
+<region> sample=percussion/drums/drums_40.flac lokey=40 hikey=40 pitch_keycenter=40 lovel=1 hivel=127 // Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v3_rr1_Mid.wav
+<region> sample=percussion/drums/drums_37.flac lokey=37 hikey=37 pitch_keycenter=37 lovel=1 hivel=127 // Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_stick_v1_rr1_Mid.wav
+<region> sample=percussion/drums/drums_45.flac lokey=45 hikey=45 pitch_keycenter=45 lovel=1 hivel=127 // Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v3_rr1_Mid.wav
+<region> sample=percussion/drums/drums_47.flac lokey=47 hikey=47 pitch_keycenter=47 lovel=1 hivel=127 // Membranophones/Struck Membranophones/Tom 1/Mallet/TomH_HitM_v3_rr1_Mid.wav
+<region> sample=percussion/drums/drums_42.flac lokey=42 hikey=42 pitch_keycenter=42 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v3_rr1_Mid.wav
+<region> sample=percussion/drums/drums_44.flac lokey=44 hikey=44 pitch_keycenter=44 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_Close_rr1_Mid.wav
+<region> sample=percussion/drums/drums_46.flac lokey=46 hikey=46 pitch_keycenter=46 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitO_rr1_Mid.wav
+<region> sample=percussion/drums/drums_49.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_1.5s.wav
+<region> sample=percussion/drums/drums_51.flac lokey=51 hikey=51 pitch_keycenter=51 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_bow_7.wav

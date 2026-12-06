@@ -1,0 +1,13 @@
+// kalimba: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=world/kalimba/kalimba_59.flac lokey=56 hikey=60 pitch_keycenter=59 tune=-31 lovel=1 hivel=127 // Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B2_k8_vl3_rr2.wav
+<region> sample=world/kalimba/kalimba_61.flac lokey=61 hikey=62 pitch_keycenter=61 lovel=1 hivel=127 // Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_C#3_k7_vl3_rr2.wav
+<region> sample=world/kalimba/kalimba_63.flac lokey=63 hikey=64 pitch_keycenter=63 tune=15 lovel=1 hivel=127 // Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_D#3_k6_vl3_rr2.wav
+<region> sample=world/kalimba/kalimba_66.flac lokey=65 hikey=67 pitch_keycenter=66 tune=-20 lovel=1 hivel=127 // Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_F#3_k10_vl3_rr2.wav
+<region> sample=world/kalimba/kalimba_68.flac lokey=68 hikey=69 pitch_keycenter=68 tune=-16 lovel=1 hivel=127 // Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_G#3_k11_vl3_rr2.wav
+<region> sample=world/kalimba/kalimba_71.flac lokey=70 hikey=72 pitch_keycenter=71 tune=9 lovel=1 hivel=127 // Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B3_k12_vl3_rr2.wav
+<region> sample=world/kalimba/kalimba_73.flac lokey=73 hikey=74 pitch_keycenter=73 tune=-6 lovel=1 hivel=127 // Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_C#4_k2_vl3_rr2.wav
+<region> sample=world/kalimba/kalimba_75.flac lokey=75 hikey=76 pitch_keycenter=75 tune=-15 lovel=1 hivel=127 // Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_D#4_k13_vl3_rr2.wav
+<region> sample=world/kalimba/kalimba_78.flac lokey=77 hikey=79 pitch_keycenter=78 tune=-48 lovel=1 hivel=127 // Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_F#4_k14_vl3_rr2.wav
+<region> sample=world/kalimba/kalimba_81.flac lokey=80 hikey=82 pitch_keycenter=81 lovel=1 hivel=127 // Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_A4_k1_vl3_rr2.wav
+<region> sample=world/kalimba/kalimba_83.flac lokey=83 hikey=86 pitch_keycenter=83 lovel=1 hivel=127 // Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B4_k15_vl3_rr2.wav

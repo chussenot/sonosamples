@@ -1,0 +1,9 @@
+// basses_trem: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=strings/basses_trem/basses_trem_31.flac lokey=28 hikey=33 pitch_keycenter=31 tune=-2 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=111663 // Strings/Solo Contrabass/Trem/BKCtbss_Trem_G0_v1_rr1.wav
+<region> sample=strings/basses_trem/basses_trem_36.flac lokey=34 hikey=38 pitch_keycenter=36 tune=3 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=121631 // Strings/Solo Contrabass/Trem/BKCtbss_Trem_C1_v2_rr1.wav
+<region> sample=strings/basses_trem/basses_trem_40.flac lokey=39 hikey=42 pitch_keycenter=40 tune=20 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=122309 // Strings/Solo Contrabass/Trem/BKCtbss_Trem_E1_v2_rr1.wav
+<region> sample=strings/basses_trem/basses_trem_44.flac lokey=43 hikey=48 pitch_keycenter=44 tune=22 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=120605 // Strings/Solo Contrabass/Trem/BKCtbss_Trem_G#1_v2_rr1.wav
+<region> sample=strings/basses_trem/basses_trem_52.flac lokey=49 hikey=54 pitch_keycenter=52 tune=14 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=112472 // Strings/Solo Contrabass/Trem/BKCtbss_Trem_E2_v2_rr1.wav
+<region> sample=strings/basses_trem/basses_trem_56.flac lokey=55 hikey=57 pitch_keycenter=56 tune=29 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=122471 // Strings/Solo Contrabass/Trem/BKCtbss_Trem_G#2_v2_rr1.wav
+<region> sample=strings/basses_trem/basses_trem_59.flac lokey=58 hikey=62 pitch_keycenter=59 tune=12 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=120887 // Strings/Solo Contrabass/Trem/BKCtbss_Trem_B2_v2_rr1.wav

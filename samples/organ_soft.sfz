@@ -1,0 +1,22 @@
+// organ_soft: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=keys/organ_soft/organ_soft_36.flac lokey=33 hikey=39 pitch_keycenter=36 tune=8 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=116317 // Keys/Organ/Quiet/NT5_Man3Quiet_122_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_42.flac lokey=40 hikey=43 pitch_keycenter=42 tune=-20 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=127133 // Keys/Organ/Quiet/NT5_Man3Quiet_128_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_45.flac lokey=44 hikey=46 pitch_keycenter=45 tune=-1 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=109839 // Keys/Organ/Quiet/NT5_Man3Quiet_131_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_48.flac lokey=47 hikey=49 pitch_keycenter=48 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=113567 // Keys/Organ/Quiet/NT5_Man3Quiet_134_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_51.flac lokey=50 hikey=52 pitch_keycenter=51 tune=-6 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=120959 // Keys/Organ/Quiet/NT5_Man3Quiet_137_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_54.flac lokey=53 hikey=55 pitch_keycenter=54 tune=-4 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=109320 // Keys/Organ/Quiet/NT5_Man3Quiet_140_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_57.flac lokey=56 hikey=58 pitch_keycenter=57 tune=-3 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=139439 // Keys/Organ/Quiet/NT5_Man3Quiet_143_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_60.flac lokey=59 hikey=61 pitch_keycenter=60 tune=-2 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=107687 // Keys/Organ/Quiet/NT5_Man3Quiet_146_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_63.flac lokey=62 hikey=64 pitch_keycenter=63 tune=-1 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=117354 // Keys/Organ/Quiet/NT5_Man3Quiet_149_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_66.flac lokey=65 hikey=67 pitch_keycenter=66 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=123819 // Keys/Organ/Quiet/NT5_Man3Quiet_152_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_69.flac lokey=68 hikey=70 pitch_keycenter=69 tune=2 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=112389 // Keys/Organ/Quiet/NT5_Man3Quiet_155_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_72.flac lokey=71 hikey=73 pitch_keycenter=72 tune=4 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=140699 // Keys/Organ/Quiet/NT5_Man3Quiet_158_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_75.flac lokey=74 hikey=76 pitch_keycenter=75 tune=3 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=126307 // Keys/Organ/Quiet/NT5_Man3Quiet_161_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_78.flac lokey=77 hikey=79 pitch_keycenter=78 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=129583 // Keys/Organ/Quiet/NT5_Man3Quiet_164_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_81.flac lokey=80 hikey=82 pitch_keycenter=81 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=140927 // Keys/Organ/Quiet/NT5_Man3Quiet_167_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_84.flac lokey=83 hikey=85 pitch_keycenter=84 tune=3 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=129619 // Keys/Organ/Quiet/NT5_Man3Quiet_170_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_87.flac lokey=86 hikey=88 pitch_keycenter=87 tune=8 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=128991 // Keys/Organ/Quiet/NT5_Man3Quiet_173_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_90.flac lokey=89 hikey=91 pitch_keycenter=90 tune=3 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=106854 // Keys/Organ/Quiet/NT5_Man3Quiet_176_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_93.flac lokey=92 hikey=94 pitch_keycenter=93 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=110705 // Keys/Organ/Quiet/NT5_Man3Quiet_179_rr1.wav
+<region> sample=keys/organ_soft/organ_soft_96.flac lokey=95 hikey=99 pitch_keycenter=96 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=138704 // Keys/Organ/Quiet/NT5_Man3Quiet_182_rr1.wav

@@ -1,0 +1,16 @@
+// piano_upright: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=keys/piano_upright/piano_upright_36.flac lokey=33 hikey=39 pitch_keycenter=36 lovel=1 hivel=127 // Keys/Upright Nr1/UR1_C1_f_RR1.wav
+<region> sample=keys/piano_upright/piano_upright_43.flac lokey=40 hikey=45 pitch_keycenter=43 lovel=1 hivel=127 // Keys/Upright Nr1/UR1_G1_f_RR2.wav
+<region> sample=keys/piano_upright/piano_upright_48.flac lokey=46 hikey=51 pitch_keycenter=48 lovel=1 hivel=127 // Keys/Upright Nr1/UR1_C2_f_RR1.wav
+<region> sample=keys/piano_upright/piano_upright_55.flac lokey=52 hikey=57 pitch_keycenter=55 lovel=1 hivel=127 // Keys/Upright Nr1/UR1_G2_f_RR1.wav
+<region> sample=keys/piano_upright/piano_upright_60.flac lokey=58 hikey=63 pitch_keycenter=60 lovel=1 hivel=127 // Keys/Upright Nr1/UR1_C3_f_RR1.wav
+<region> sample=keys/piano_upright/piano_upright_67.flac lokey=64 hikey=69 pitch_keycenter=67 lovel=1 hivel=127 // Keys/Upright Nr1/UR1_G3_f_RR1.wav
+<region> sample=keys/piano_upright/piano_upright_72.flac lokey=70 hikey=75 pitch_keycenter=72 lovel=1 hivel=127 // Keys/Upright Nr1/UR1_C4_f_RR1.wav
+<region> sample=keys/piano_upright/piano_upright_79.flac lokey=76 hikey=81 pitch_keycenter=79 lovel=1 hivel=127 // Keys/Upright Nr1/UR1_G4_f_RR1.wav
+<region> sample=keys/piano_upright/piano_upright_84.flac lokey=82 hikey=87 pitch_keycenter=84 lovel=1 hivel=127 // Keys/Upright Nr1/UR1_C5_f_RR1.wav
+<region> sample=keys/piano_upright/piano_upright_91.flac lokey=88 hikey=93 pitch_keycenter=91 lovel=1 hivel=127 // Keys/Upright Nr1/UR1_G5_f_RR1.wav
+<region> sample=keys/piano_upright/piano_upright_96.flac lokey=94 hikey=99 pitch_keycenter=96 lovel=1 hivel=127 // Keys/Upright Nr1/UR1_C6_f_RR1.wav
+<region> sample=keys/piano_upright/piano_upright_103.flac lokey=100 hikey=105 pitch_keycenter=103 lovel=1 hivel=127 // Keys/Upright Nr1/UR1_G6_f_RR1.wav
+<region> sample=keys/piano_upright/piano_upright_108.flac lokey=106 hikey=111 pitch_keycenter=108 lovel=1 hivel=127 // Keys/Upright Nr1/UR1_C7_f_RR1.wav
+<region> sample=keys/piano_upright/piano_upright_115.flac lokey=112 hikey=118 pitch_keycenter=115 lovel=1 hivel=127 // Keys/Upright Nr1/UR1_G7_f_RR1.wav

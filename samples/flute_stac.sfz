@@ -1,0 +1,10 @@
+// flute_stac: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=woodwinds/flute_stac/flute_stac_69.flac lokey=66 hikey=70 pitch_keycenter=69 tune=-2 lovel=1 hivel=127 // Woodwinds/Flute/stac/LDFlute_stac_A3_v3_rr1.wav
+<region> sample=woodwinds/flute_stac/flute_stac_72.flac lokey=71 hikey=74 pitch_keycenter=72 tune=-14 lovel=1 hivel=127 // Woodwinds/Flute/stac/LDFlute_stac_C4_v4_rr1.wav
+<region> sample=woodwinds/flute_stac/flute_stac_76.flac lokey=75 hikey=78 pitch_keycenter=76 tune=-12 lovel=1 hivel=127 // Woodwinds/Flute/stac/LDFlute_stac_E4_v3_rr1.wav
+<region> sample=woodwinds/flute_stac/flute_stac_81.flac lokey=79 hikey=82 pitch_keycenter=81 tune=-12 lovel=1 hivel=127 // Woodwinds/Flute/stac/LDFlute_stac_A4_v3_rr1.wav
+<region> sample=woodwinds/flute_stac/flute_stac_84.flac lokey=83 hikey=86 pitch_keycenter=84 tune=-6 lovel=1 hivel=127 // Woodwinds/Flute/stac/LDFlute_stac_C5_v3_rr1.wav
+<region> sample=woodwinds/flute_stac/flute_stac_88.flac lokey=87 hikey=90 pitch_keycenter=88 tune=-7 lovel=1 hivel=127 // Woodwinds/Flute/stac/LDFlute_stac_E5_v3_rr1.wav
+<region> sample=woodwinds/flute_stac/flute_stac_93.flac lokey=91 hikey=94 pitch_keycenter=93 tune=-4 lovel=1 hivel=127 // Woodwinds/Flute/stac/LDFlute_stac_A5_v3_rr1.wav
+<region> sample=woodwinds/flute_stac/flute_stac_96.flac lokey=95 hikey=99 pitch_keycenter=96 tune=-5 lovel=1 hivel=127 // Woodwinds/Flute/stac/LDFlute_stac_C6_v2_rr1.wav

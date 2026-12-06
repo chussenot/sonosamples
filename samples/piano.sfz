@@ -1,0 +1,78 @@
+// piano: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=keys/piano/piano_22_v1.flac lokey=19 hikey=23 pitch_keycenter=22 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#-1_v2_rr1_Player.wav
+<region> sample=keys/piano/piano_22_v80.flac lokey=19 hikey=23 pitch_keycenter=22 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#-1_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_24_v1.flac lokey=24 hikey=25 pitch_keycenter=24 tune=4 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C0_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_24_v80.flac lokey=24 hikey=25 pitch_keycenter=24 tune=-9 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C0_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_27_v1.flac lokey=26 hikey=28 pitch_keycenter=27 tune=21 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#0_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_27_v80.flac lokey=26 hikey=28 pitch_keycenter=27 tune=-15 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#0_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_30_v1.flac lokey=29 hikey=31 pitch_keycenter=30 tune=6 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#0_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_30_v80.flac lokey=29 hikey=31 pitch_keycenter=30 tune=-23 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#0_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_33_v1.flac lokey=32 hikey=34 pitch_keycenter=33 tune=6 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A0_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_33_v80.flac lokey=32 hikey=34 pitch_keycenter=33 tune=-7 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A0_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_36_v1.flac lokey=35 hikey=37 pitch_keycenter=36 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_36_v80.flac lokey=35 hikey=37 pitch_keycenter=36 tune=-6 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_39_v1.flac lokey=38 hikey=40 pitch_keycenter=39 tune=7 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#1_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_39_v80.flac lokey=38 hikey=40 pitch_keycenter=39 tune=1 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#1_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_42_v1.flac lokey=41 hikey=43 pitch_keycenter=42 tune=1 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#1_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_42_v80.flac lokey=41 hikey=43 pitch_keycenter=42 tune=-6 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#1_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_45_v1.flac lokey=44 hikey=46 pitch_keycenter=45 tune=8 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A1_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_45_v80.flac lokey=44 hikey=46 pitch_keycenter=45 tune=-5 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A1_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_48_v1.flac lokey=47 hikey=49 pitch_keycenter=48 tune=8 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_48_v80.flac lokey=47 hikey=49 pitch_keycenter=48 tune=-9 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_50_v1.flac lokey=50 hikey=51 pitch_keycenter=50 tune=7 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D2_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_50_v80.flac lokey=50 hikey=51 pitch_keycenter=50 tune=-6 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D2_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_52_v1.flac lokey=52 hikey=53 pitch_keycenter=52 tune=5 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E2_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_52_v80.flac lokey=52 hikey=53 pitch_keycenter=52 tune=-1 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E2_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_54_v1.flac lokey=54 hikey=55 pitch_keycenter=54 tune=5 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#2_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_54_v80.flac lokey=54 hikey=55 pitch_keycenter=54 tune=-9 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#2_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_56_v1.flac lokey=56 hikey=57 pitch_keycenter=56 tune=6 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#2_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_56_v80.flac lokey=56 hikey=57 pitch_keycenter=56 tune=-4 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#2_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_58_v1.flac lokey=58 hikey=59 pitch_keycenter=58 tune=9 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#2_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_58_v80.flac lokey=58 hikey=59 pitch_keycenter=58 tune=-3 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#2_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_60_v1.flac lokey=60 hikey=61 pitch_keycenter=60 tune=5 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_60_v80.flac lokey=60 hikey=61 pitch_keycenter=60 tune=-8 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_62_v1.flac lokey=62 hikey=63 pitch_keycenter=62 tune=10 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D3_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_62_v80.flac lokey=62 hikey=63 pitch_keycenter=62 tune=-1 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D3_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_64_v1.flac lokey=64 hikey=65 pitch_keycenter=64 tune=9 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E3_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_64_v80.flac lokey=64 hikey=65 pitch_keycenter=64 tune=2 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E3_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_66_v1.flac lokey=66 hikey=67 pitch_keycenter=66 tune=5 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#3_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_66_v80.flac lokey=66 hikey=67 pitch_keycenter=66 tune=-7 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#3_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_68_v1.flac lokey=68 hikey=69 pitch_keycenter=68 tune=2 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#3_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_68_v80.flac lokey=68 hikey=69 pitch_keycenter=68 tune=-3 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#3_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_70_v1.flac lokey=70 hikey=71 pitch_keycenter=70 tune=6 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#3_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_70_v80.flac lokey=70 hikey=71 pitch_keycenter=70 tune=-2 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#3_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_72_v1.flac lokey=72 hikey=73 pitch_keycenter=72 tune=3 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_72_v80.flac lokey=72 hikey=73 pitch_keycenter=72 tune=-4 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_74_v1.flac lokey=74 hikey=75 pitch_keycenter=74 tune=2 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D4_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_74_v80.flac lokey=74 hikey=75 pitch_keycenter=74 tune=-7 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D4_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_76_v1.flac lokey=76 hikey=77 pitch_keycenter=76 tune=1 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E4_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_76_v80.flac lokey=76 hikey=77 pitch_keycenter=76 tune=-5 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E4_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_78_v1.flac lokey=78 hikey=79 pitch_keycenter=78 tune=-1 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#4_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_78_v80.flac lokey=78 hikey=79 pitch_keycenter=78 tune=-5 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#4_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_80_v1.flac lokey=80 hikey=81 pitch_keycenter=80 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#4_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_80_v80.flac lokey=80 hikey=81 pitch_keycenter=80 tune=-16 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#4_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_82_v1.flac lokey=82 hikey=82 pitch_keycenter=82 tune=-10 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#4_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_82_v80.flac lokey=82 hikey=82 pitch_keycenter=82 tune=-8 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#4_v3_rr1_Player.wav
+<region> sample=keys/piano/piano_83_v1.flac lokey=83 hikey=83 pitch_keycenter=83 tune=-2 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_B4_v3_rr1_Player.wav
+<region> sample=keys/piano/piano_83_v80.flac lokey=83 hikey=83 pitch_keycenter=83 tune=-10 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_B4_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_84_v1.flac lokey=84 hikey=85 pitch_keycenter=84 tune=-2 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_84_v80.flac lokey=84 hikey=85 pitch_keycenter=84 tune=-5 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_87_v1.flac lokey=86 hikey=88 pitch_keycenter=87 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#5_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_87_v80.flac lokey=86 hikey=88 pitch_keycenter=87 tune=-4 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#5_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_90_v1.flac lokey=89 hikey=91 pitch_keycenter=90 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#5_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_90_v80.flac lokey=89 hikey=91 pitch_keycenter=90 tune=-2 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#5_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_93_v1.flac lokey=92 hikey=94 pitch_keycenter=93 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A5_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_93_v80.flac lokey=92 hikey=94 pitch_keycenter=93 tune=-3 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A5_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_96_v1.flac lokey=95 hikey=97 pitch_keycenter=96 tune=-6 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C6_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_96_v80.flac lokey=95 hikey=97 pitch_keycenter=96 tune=-3 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C6_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_99_v1.flac lokey=98 hikey=100 pitch_keycenter=99 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#6_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_99_v80.flac lokey=98 hikey=100 pitch_keycenter=99 tune=1 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#6_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_102_v1.flac lokey=101 hikey=102 pitch_keycenter=102 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#6_v3_rr1_Player.wav
+<region> sample=keys/piano/piano_102_v80.flac lokey=101 hikey=102 pitch_keycenter=102 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#6_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_103_v1.flac lokey=103 hikey=104 pitch_keycenter=103 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G6_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_103_v80.flac lokey=103 hikey=104 pitch_keycenter=103 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G6_v2_rr1_Player.wav
+<region> sample=keys/piano/piano_105_v1.flac lokey=105 hikey=106 pitch_keycenter=105 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A6_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_105_v80.flac lokey=105 hikey=106 pitch_keycenter=105 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A6_v4_rr1_Player.wav
+<region> sample=keys/piano/piano_108_v1.flac lokey=107 hikey=111 pitch_keycenter=108 lovel=1 hivel=79 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C7_v1_rr1_Player.wav
+<region> sample=keys/piano/piano_108_v80.flac lokey=107 hikey=111 pitch_keycenter=108 lovel=80 hivel=127 // Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C7_v4_rr1_Player.wav

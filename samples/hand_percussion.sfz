@@ -1,0 +1,17 @@
+// hand_percussion: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=percussion/hand_percussion/hand_percussion_63.flac lokey=63 hikey=63 pitch_keycenter=63 lovel=1 hivel=127 // Membranophones/Struck Membranophones/Conga/Conga_HitN_v3_rr1_Sum.wav
+<region> sample=percussion/hand_percussion/hand_percussion_62.flac lokey=62 hikey=62 pitch_keycenter=62 lovel=1 hivel=127 // Membranophones/Struck Membranophones/Conga/Conga_HitFM_v2_rr1_Sum.wav
+<region> sample=percussion/hand_percussion/hand_percussion_64.flac lokey=64 hikey=64 pitch_keycenter=64 lovel=1 hivel=127 // Membranophones/Struck Membranophones/Conga/Tumba_HitN_v3_rr1_Sum.wav
+<region> sample=percussion/hand_percussion/hand_percussion_60.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=1 hivel=127 // Membranophones/Struck Membranophones/Bongos/BongoH_Hit1_v3_rr1_Mid.wav
+<region> sample=percussion/hand_percussion/hand_percussion_61.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=1 hivel=127 // Membranophones/Struck Membranophones/Bongos/BongoL_Hit1_v3_rr1_Mid.wav
+<region> sample=percussion/hand_percussion/hand_percussion_54.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Hit_v2_rr1_Mid.wav
+<region> sample=percussion/hand_percussion/hand_percussion_70.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Shaker, Small/Mid_Shaker_Slap_rr1.wav
+<region> sample=percussion/hand_percussion/hand_percussion_75.flac lokey=75 hikey=75 pitch_keycenter=75 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Claves/Claves1_Hit_v3_rr1_Mid.wav
+<region> sample=percussion/hand_percussion/hand_percussion_76.flac lokey=76 hikey=76 pitch_keycenter=76 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Woodblock/wood_click_mp.wav
+<region> sample=percussion/hand_percussion/hand_percussion_56.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Cowbells/Cowbell1_Normal_v3_rr1_Mid.wav
+<region> sample=percussion/hand_percussion/hand_percussion_81.flac lokey=81 hikey=81 pitch_keycenter=81 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Triangles/Legacy/1/triangle1_hit_mp.wav
+<region> sample=percussion/hand_percussion/hand_percussion_73.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Guiro/Guiro_Hit_rr1_Mid.wav
+<region> sample=percussion/hand_percussion/hand_percussion_74.flac lokey=74 hikey=74 pitch_keycenter=74 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Guiro/Guiro_Med_rr1_Mid.wav
+<region> sample=percussion/hand_percussion/hand_percussion_83.flac lokey=83 hikey=83 pitch_keycenter=83 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Sleigh Bells/Sleighbells_Hit_rr1_Mid.wav
+<region> sample=percussion/hand_percussion/hand_percussion_84.flac lokey=84 hikey=84 pitch_keycenter=84 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Mark Trees/Legacy/windchimes_desc1.wav

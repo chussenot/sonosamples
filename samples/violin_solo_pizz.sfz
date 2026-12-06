@@ -1,0 +1,15 @@
+// violin_solo_pizz: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=strings/violin_solo_pizz/violin_solo_pizz_67.flac lokey=64 hikey=68 pitch_keycenter=67 lovel=1 hivel=127 // Strings/Solo Violin/Pizz/LLVln_Pizz_G3_f_RR1.wav
+<region> sample=strings/violin_solo_pizz/violin_solo_pizz_69.flac lokey=69 hikey=70 pitch_keycenter=69 lovel=1 hivel=127 // Strings/Solo Violin/Pizz/LLVln_Pizz_A3_f_RR1.wav
+<region> sample=strings/violin_solo_pizz/violin_solo_pizz_72.flac lokey=71 hikey=74 pitch_keycenter=72 lovel=1 hivel=127 // Strings/Solo Violin/Pizz/LLVln_Pizz_C4_f_RR1.wav
+<region> sample=strings/violin_solo_pizz/violin_solo_pizz_76.flac lokey=75 hikey=77 pitch_keycenter=76 lovel=1 hivel=127 // Strings/Solo Violin/Pizz/LLVln_Pizz_E4_f_RR1.wav
+<region> sample=strings/violin_solo_pizz/violin_solo_pizz_79.flac lokey=78 hikey=80 pitch_keycenter=79 lovel=1 hivel=127 // Strings/Solo Violin/Pizz/LLVln_Pizz_G4_f_RR1.wav
+<region> sample=strings/violin_solo_pizz/violin_solo_pizz_81.flac lokey=81 hikey=82 pitch_keycenter=81 lovel=1 hivel=127 // Strings/Solo Violin/Pizz/LLVln_Pizz_A4_f_RR1.wav
+<region> sample=strings/violin_solo_pizz/violin_solo_pizz_84.flac lokey=83 hikey=86 pitch_keycenter=84 lovel=1 hivel=127 // Strings/Solo Violin/Pizz/LLVln_Pizz_C5_f_RR1.wav
+<region> sample=strings/violin_solo_pizz/violin_solo_pizz_88.flac lokey=87 hikey=89 pitch_keycenter=88 lovel=1 hivel=127 // Strings/Solo Violin/Pizz/LLVln_Pizz_E5_f_RR1.wav
+<region> sample=strings/violin_solo_pizz/violin_solo_pizz_91.flac lokey=90 hikey=92 pitch_keycenter=91 lovel=1 hivel=127 // Strings/Solo Violin/Pizz/LLVln_Pizz_G5_f_RR1.wav
+<region> sample=strings/violin_solo_pizz/violin_solo_pizz_93.flac lokey=93 hikey=96 pitch_keycenter=93 lovel=1 hivel=127 // Strings/Solo Violin/Pizz/LLVln_Pizz_A5_f_RR1.wav
+<region> sample=strings/violin_solo_pizz/violin_solo_pizz_100.flac lokey=97 hikey=102 pitch_keycenter=100 lovel=1 hivel=127 // Strings/Solo Violin/Pizz/LLVln_Pizz_E6_f_RR1.wav
+<region> sample=strings/violin_solo_pizz/violin_solo_pizz_105.flac lokey=103 hikey=106 pitch_keycenter=105 lovel=1 hivel=127 // Strings/Solo Violin/Pizz/LLVln_Pizz_A6_f_RR1.wav
+<region> sample=strings/violin_solo_pizz/violin_solo_pizz_108.flac lokey=107 hikey=111 pitch_keycenter=108 lovel=1 hivel=127 // Strings/Solo Violin/Pizz/LLVln_Pizz_C7_f.wav

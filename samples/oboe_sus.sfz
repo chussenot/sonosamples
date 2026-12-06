@@ -1,0 +1,11 @@
+// oboe_sus: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=woodwinds/oboe_sus/oboe_sus_58.flac lokey=55 hikey=60 pitch_keycenter=58 tune=-3 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=107061 // Woodwinds/Oboe/Vib/Oboe_Vib_A#2_v3_Main.wav
+<region> sample=woodwinds/oboe_sus/oboe_sus_62.flac lokey=61 hikey=63 pitch_keycenter=62 tune=-3 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=128890 // Woodwinds/Oboe/Vib/Oboe_Vib_D3_v3_Main.wav
+<region> sample=woodwinds/oboe_sus/oboe_sus_65.flac lokey=64 hikey=67 pitch_keycenter=65 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=112659 // Woodwinds/Oboe/Vib/Oboe_Vib_F3_v3_Main.wav
+<region> sample=woodwinds/oboe_sus/oboe_sus_70.flac lokey=68 hikey=72 pitch_keycenter=70 tune=-2 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=113981 // Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v3_Main.wav
+<region> sample=woodwinds/oboe_sus/oboe_sus_74.flac lokey=73 hikey=75 pitch_keycenter=74 tune=-3 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=106793 // Woodwinds/Oboe/Vib/Oboe_Vib_D4_v3_Main.wav
+<region> sample=woodwinds/oboe_sus/oboe_sus_77.flac lokey=76 hikey=79 pitch_keycenter=77 tune=-2 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=111359 // Woodwinds/Oboe/Vib/Oboe_Vib_F4_v1_Main.wav
+<region> sample=woodwinds/oboe_sus/oboe_sus_82.flac lokey=80 hikey=84 pitch_keycenter=82 tune=-2 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=131744 // Woodwinds/Oboe/Vib/Oboe_Vib_A#4_v3_Main.wav
+<region> sample=woodwinds/oboe_sus/oboe_sus_86.flac lokey=85 hikey=87 pitch_keycenter=86 tune=7 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=107360 // Woodwinds/Oboe/Vib/Oboe_Vib_D5_v3_Main.wav
+<region> sample=woodwinds/oboe_sus/oboe_sus_89.flac lokey=88 hikey=92 pitch_keycenter=89 tune=5 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=130241 // Woodwinds/Oboe/Vib/Oboe_Vib_F5_v3_Main.wav

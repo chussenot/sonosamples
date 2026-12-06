@@ -1,0 +1,13 @@
+// vibraphone: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=mallets/vibraphone/vibraphone_53.flac lokey=50 hikey=55 pitch_keycenter=53 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F2_v2_rr1_Main.wav
+<region> sample=mallets/vibraphone/vibraphone_57.flac lokey=56 hikey=58 pitch_keycenter=57 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A2_v2_rr1_Main.wav
+<region> sample=mallets/vibraphone/vibraphone_60.flac lokey=59 hikey=62 pitch_keycenter=60 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C3_v2_rr1_Main.wav
+<region> sample=mallets/vibraphone/vibraphone_64.flac lokey=63 hikey=65 pitch_keycenter=64 tune=3 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E3_v2_rr1_Main.wav
+<region> sample=mallets/vibraphone/vibraphone_67.flac lokey=66 hikey=69 pitch_keycenter=67 tune=3 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_G3_v2_rr1_Main.wav
+<region> sample=mallets/vibraphone/vibraphone_71.flac lokey=70 hikey=72 pitch_keycenter=71 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_B3_v2_rr1_Main.wav
+<region> sample=mallets/vibraphone/vibraphone_74.flac lokey=73 hikey=75 pitch_keycenter=74 tune=1 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_D4_v2_rr1_Main.wav
+<region> sample=mallets/vibraphone/vibraphone_77.flac lokey=76 hikey=79 pitch_keycenter=77 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F4_v2_rr1_Main.wav
+<region> sample=mallets/vibraphone/vibraphone_81.flac lokey=80 hikey=82 pitch_keycenter=81 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A4_v2_rr1_Main.wav
+<region> sample=mallets/vibraphone/vibraphone_84.flac lokey=83 hikey=86 pitch_keycenter=84 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C5_v2_rr1_Main.wav
+<region> sample=mallets/vibraphone/vibraphone_88.flac lokey=87 hikey=91 pitch_keycenter=88 tune=-1 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E5_v2_rr1_Main.wav

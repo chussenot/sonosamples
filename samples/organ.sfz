@@ -1,0 +1,19 @@
+// organ: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=keys/organ/organ_24.flac lokey=21 hikey=27 pitch_keycenter=24 tune=-3 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=116927 // Keys/Organ/Loud/Rode_Man3Open_01.wav
+<region> sample=keys/organ/organ_30.flac lokey=28 hikey=31 pitch_keycenter=30 tune=-3 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=132146 // Keys/Organ/Loud/Rode_Man3Open_07.wav
+<region> sample=keys/organ/organ_33.flac lokey=32 hikey=34 pitch_keycenter=33 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=131039 // Keys/Organ/Loud/Rode_Man3Open_10.wav
+<region> sample=keys/organ/organ_36.flac lokey=35 hikey=37 pitch_keycenter=36 tune=-2 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=133223 // Keys/Organ/Loud/Rode_Man3Open_13.wav
+<region> sample=keys/organ/organ_39.flac lokey=38 hikey=40 pitch_keycenter=39 tune=-2 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=123323 // Keys/Organ/Loud/Rode_Man3Open_16.wav
+<region> sample=keys/organ/organ_42.flac lokey=41 hikey=43 pitch_keycenter=42 tune=-2 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=124046 // Keys/Organ/Loud/Rode_Man3Open_19.wav
+<region> sample=keys/organ/organ_45.flac lokey=44 hikey=49 pitch_keycenter=45 tune=-1 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=105939 // Keys/Organ/Loud/Rode_Man3Open_22.wav
+<region> sample=keys/organ/organ_54.flac lokey=50 hikey=57 pitch_keycenter=54 tune=1 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=117049 // Keys/Organ/Loud/Rode_Man3Open_31.wav
+<region> sample=keys/organ/organ_60.flac lokey=58 hikey=61 pitch_keycenter=60 tune=2 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=133391 // Keys/Organ/Loud/Rode_Man3Open_37.wav
+<region> sample=keys/organ/organ_63.flac lokey=62 hikey=64 pitch_keycenter=63 tune=3 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=134119 // Keys/Organ/Loud/Rode_Man3Open_40.wav
+<region> sample=keys/organ/organ_66.flac lokey=65 hikey=67 pitch_keycenter=66 tune=1 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=140523 // Keys/Organ/Loud/Rode_Man3Open_43.wav
+<region> sample=keys/organ/organ_69.flac lokey=68 hikey=70 pitch_keycenter=69 tune=1 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=137414 // Keys/Organ/Loud/Rode_Man3Open_46.wav
+<region> sample=keys/organ/organ_72.flac lokey=71 hikey=73 pitch_keycenter=72 tune=1 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=107771 // Keys/Organ/Loud/Rode_Man3Open_49.wav
+<region> sample=keys/organ/organ_75.flac lokey=74 hikey=76 pitch_keycenter=75 tune=2 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=110871 // Keys/Organ/Loud/Rode_Man3Open_52.wav
+<region> sample=keys/organ/organ_78.flac lokey=77 hikey=79 pitch_keycenter=78 tune=2 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=132215 // Keys/Organ/Loud/Rode_Man3Open_55.wav
+<region> sample=keys/organ/organ_81.flac lokey=80 hikey=88 pitch_keycenter=81 tune=1 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=128699 // Keys/Organ/Loud/Rode_Man3Open_58.wav
+<region> sample=keys/organ/organ_96.flac lokey=89 hikey=99 pitch_keycenter=96 tune=6 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=39690 loop_end=122049 // Keys/Organ/Loud/Rode_Man3Open_61.wav

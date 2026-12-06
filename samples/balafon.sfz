@@ -1,0 +1,8 @@
+// balafon: curated from VSCO 2 CE (4403009) or VCSL, CC0 1.0, by sonosamples/curate.py.
+// Do not edit: rerun the script.
+<region> sample=world/balafon/balafon_61.flac lokey=58 hikey=63 pitch_keycenter=61 tune=-26 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Balafon/Soft Mallet/EthnicXylo_softM_C#3_vl3_rr1_Mid.wav
+<region> sample=world/balafon/balafon_65.flac lokey=64 hikey=68 pitch_keycenter=65 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Balafon/Soft Mallet/EthnicXylo_softM_F3_vl3_rr1_Mid.wav
+<region> sample=world/balafon/balafon_72.flac lokey=69 hikey=74 pitch_keycenter=72 tune=33 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Balafon/Soft Mallet/EthnicXylo_softM_C4_vl3_rr2_Mid.wav
+<region> sample=world/balafon/balafon_77.flac lokey=75 hikey=80 pitch_keycenter=77 tune=5 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Balafon/Soft Mallet/EthnicXylo_softM_F4_vl3_rr1_Mid.wav
+<region> sample=world/balafon/balafon_84.flac lokey=81 hikey=86 pitch_keycenter=84 tune=3 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Balafon/Soft Mallet/EthnicXylo_softM_C5_vl3_rr1_Mid.wav
+<region> sample=world/balafon/balafon_89.flac lokey=87 hikey=92 pitch_keycenter=89 tune=14 lovel=1 hivel=127 // Idiophones/Struck Idiophones/Balafon/Soft Mallet/EthnicXylo_softM_F5_vl3_rr1_Mid.wav
